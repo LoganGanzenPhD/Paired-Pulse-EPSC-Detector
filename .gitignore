@@ -1,0 +1,13 @@
+# your recordings (only sample_data/ is tracked)
+data/
+
+# notebook outputs: result tables and figures
+*.csv
+figures/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
